@@ -1,0 +1,231 @@
+/* =================================
+   1. DESIGN SYSTEM
+================================= */
+
+:root {
+
+    /* Colours */
+    --primary: #493126;
+    --accent: #B96F45;
+    --neutral: #F7F0E5;
+
+    /* Font */
+    --font: Arial, Helvetica, sans-serif;
+
+    /* Font Sizes */
+    --heading-size: 48px;
+    --section-heading: 32px;
+    --body-size: 16px;
+    --nav-size: 15px;
+
+    /* Spacing */
+    --small-space: 12px;
+    --medium-space: 20px;
+    --large-space: 32px;
+    --section-padding: 64px;
+
+}
+
+
+/* =================================
+   2. GENERAL STYLING
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    margin: 0;
+
+    background-color: var(--neutral);
+    color: var(--primary);
+
+    font-family: var(--font);
+    font-size: var(--body-size);
+
+    line-height: 1.6;
+
+}
+
+
+/* =================================
+   3. HEADER
+================================= */
+
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    padding: var(--medium-space) 40px;
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    border-bottom: 1px solid var(--accent);
+
+}
+
+/* Restaurant Name */
+header p {
+
+    margin: 0;
+
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+/* Navigation */
+nav ul {
+
+    display: flex;
+
+    gap: var(--large-space);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+}
+
+nav a {
+
+    color: var(--neutral);
+
+    font-size: var(--nav-size);
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+
+/* =================================
+   4. HERO SECTION
+================================= */
+
+#home {
+
+    padding: 100px 40px;
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+}
+
+#home h1 {
+
+    max-width: 750px;
+
+    margin-bottom: var(--medium-space);
+
+    font-size: var(--heading-size);
+
+    line-height: 1.2;
+
+}
+
+#home p {
+
+    max-width: 600px;
+
+    margin-bottom: var(--large-space);
+    
+    font-size: 18px;
+
+}
+
+/* Hero Button */
+#home button {
+    padding: 14px 24px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--accent);
+    color: var(--neutral);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* =================================
+   5. OTHER SECTIONS
+================================= */
+
+main > section:not(#home) {
+    padding: var(--section-padding) 40px;
+}
+
+main > section h2 {
+    font-size: var(--section-heading);
+}
+
+
+/* =================================
+   6. FOOTER
+================================= */
+
+footer {
+
+    padding: var(--large-space);
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    text-align: center;
+
+}
+
+
+/* =================================
+   7. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--medium-space);
+        padding: var(--medium-space);
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--medium-space);
+    }
+
+    #home {
+        padding: 70px var(--medium-space);
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    main > section:not(#home) {
+        padding: 40px var(--medium-space);
+    }
+
+}
+
+
+/* Task-02 Done!!! */
