@@ -1,0 +1,284 @@
+/* 1. Design System */
+/*================================*/
+
+:root {
+
+    /* Website colours */
+    --primary: #6B3410;
+    --accent: #B94F0A;
+    --neutral: #FFF5EB;
+
+    /* Website font */
+    --font: Arial, Helvetica, sans-serif;
+
+    /* Text sizes */
+    --heading-size: 48px;
+    --section-heading: 32px;
+    --body-size: 16px;
+    --nav-size: 15px;
+
+    /* Common spacing */
+    --small-space: 10px;
+    --medium-space: 20px;
+    --large-space: 40px;
+    --section-padding: 50px;
+
+}
+
+
+/* 2. Basic Styling */
+/*================================*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--neutral);
+    color: var(--primary);
+
+    font-family: var(--font);
+    font-size: var(--body-size);
+
+    line-height: 1.6;
+}
+
+
+/* 3. Header and Navigation */
+/*================================*/
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: var(--medium-space) 40px;
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    border-bottom: 1px solid var(--accent);
+    
+}
+
+/* Restaurant name */
+header .branding {
+    display: flex;
+    align-items: center;
+    gap: var(--medium-space);
+}
+
+.logo img {
+    width: 65px;
+    object-fit: contain;
+}
+
+header .branding p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+nav ul {
+    display: flex;
+    gap: var(--large-space);
+
+    list-style: none;
+}
+
+nav a {
+    color: var(--neutral);
+
+    font-size: var(--nav-size);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Link hover effect */
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* 4. Hero Section */
+/*================================*/
+
+#home {
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    padding-bottom: 100px;
+}
+
+/* Main heading */
+#home h1 {
+    max-width: 750px;
+
+    margin-bottom: var(--large-space);
+
+    font-size: var(--heading-size);
+    line-height: 1.2;
+}
+
+/* Hero description */
+#home p {
+    max-width: 600px;
+    margin-bottom: var(--large-space);
+    font-size: 18px;
+}
+
+/* Menu button */
+.hero-button {
+    padding: 14px 24px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--accent);
+
+    font-size: 16px;
+    font-weight: bold;
+    
+    cursor: pointer;
+}
+
+.hero-button a {
+    color: var(--neutral);
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    opacity: 0.9;
+}
+
+
+/* 5. Other Sections */
+/*================================*/
+
+main > section {
+    padding-top: var(--section-padding);
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* Section headings */
+main > section h2 {
+    font-size: var(--section-heading);
+}
+
+
+/*6. Menu Section Styling*/
+/*================================*/
+
+.menu-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Grid layout for menu items */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Menu Card Styling */
+.menu-card {
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    padding: var(--medium-space);
+}
+
+.card-bottom {
+
+    margin-top: auto;
+    padding-top: var(--medium-space);
+
+}
+
+
+/* 7. Opening Hours */
+/*================================*/
+
+#hours ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+}
+
+#hours li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--accent);
+}
+
+
+/* 8. Footer */
+/*================================*/
+
+footer {
+    margin-top: 100px;
+
+    padding: var(--large-space);
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    text-align: center;
+}
+
+
+
+
+
+/* 7. Mobile Styling */
+/*================================*/
+
+@media (max-width: 700px) {
+
+    /* Stacks header items on smaller screens */
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--medium-space);
+        padding: var(--medium-space);
+    }
+
+    /* Allows navigation links to wrap */
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--medium-space);
+    }
+
+    /* Adjusts hero spacing */
+    #home {
+        padding: 70px var(--medium-space);
+    }
+
+    /* Reduces heading size */
+    #home h1 {
+        font-size: 36px;
+    }
+
+    /* Reduces section spacing */
+    main > section:not(#home) {
+        padding: 40px var(--medium-space);
+    }
+
+}
