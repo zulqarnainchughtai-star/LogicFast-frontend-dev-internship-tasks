@@ -22,6 +22,15 @@ LogicFast-frontend-dev-internship-tasks/
 │       ├── images/
 │       └── screenshots/
 │
+├── Task-03/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       ├── images/
+│       ├── screenshots/
+│       ├── README.md
+│       └── SUBMISSION_NOTE.md
+│
 └── README.md
 ```
 
@@ -42,12 +51,22 @@ LogicFast-frontend-dev-internship-tasks/
 - Styled the navigation and hero section.
 - Improved the overall visual consistency and readability.
 
+### Task 3 – Layout with Flexbox & Grid
+- Created six fictional restaurant menu cards with descriptions, images, and prices in PKR.
+- Used CSS Grid to arrange menu cards into three columns on desktop screens.
+- Used Flexbox to align card content and keep prices at the bottom.
+- Applied Flexbox to align the logo and navigation links.
+- Improved image optimization, spacing, and overall layout.
+
 ## Technologies Used
 
 - HTML5
 - CSS3
+- CSS Grid
+- CSS Flexbox
 - CSS Variables
 - Semantic HTML
+- WebP Images
 - Git and GitHub
 
 ## Purpose
