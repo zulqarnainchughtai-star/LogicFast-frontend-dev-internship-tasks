@@ -1,61 +1,47 @@
-/* =================================
-   1. DESIGN SYSTEM
-================================= */
-
+/* 1. Design System */
 :root {
 
-    /* Colours */
+    /* Website colours */
     --primary: #493126;
     --accent: #B96F45;
     --neutral: #F7F0E5;
 
-    /* Font */
+    /* Website font */
     --font: Arial, Helvetica, sans-serif;
 
-    /* Font Sizes */
+    /* Text sizes */
     --heading-size: 48px;
     --section-heading: 32px;
     --body-size: 16px;
     --nav-size: 15px;
 
-    /* Spacing */
-    --small-space: 12px;
+    /* Common spacing */
     --medium-space: 20px;
     --large-space: 32px;
-    --section-padding: 64px;
+    --section-padding: 48px;
 
 }
 
 
-/* =================================
-   2. GENERAL STYLING
-================================= */
+/* 2. Basic Styling */
 
 * {
     box-sizing: border-box;
 }
 
 body {
-
     margin: 0;
-
     background-color: var(--neutral);
     color: var(--primary);
-
     font-family: var(--font);
     font-size: var(--body-size);
-
     line-height: 1.6;
-
 }
 
 
-/* =================================
-   3. HEADER
-================================= */
+/* 3. Header and Navigation */
 
 header {
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -64,142 +50,103 @@ header {
     top: 0;
 
     padding: var(--medium-space) 40px;
-
     background-color: var(--primary);
     color: var(--neutral);
-
     border-bottom: 1px solid var(--accent);
-
 }
 
-/* Restaurant Name */
+/* Restaurant name */
 header p {
-
     margin: 0;
-
     font-size: 24px;
     font-weight: bold;
-
 }
 
-/* Navigation */
+/* Navigation links */
 nav ul {
-
     display: flex;
-
     gap: var(--large-space);
-
     margin: 0;
     padding: 0;
-
     list-style: none;
-
 }
 
 nav a {
-
     color: var(--neutral);
-
     font-size: var(--nav-size);
-
     text-decoration: none;
-
     font-weight: bold;
-
 }
 
+/* Link hover effect */
 nav a:hover {
     color: var(--accent);
 }
 
 
-/* =================================
-   4. HERO SECTION
-================================= */
+/* 4. Hero Section */
 
 #home {
-
     padding: 100px 40px;
-
     background-color: var(--primary);
     color: var(--neutral);
-
 }
 
+/* Main heading */
 #home h1 {
-
     max-width: 750px;
-
     margin-bottom: var(--medium-space);
-
     font-size: var(--heading-size);
-
     line-height: 1.2;
-
 }
 
+/* Hero description */
 #home p {
-
     max-width: 600px;
-
     margin-bottom: var(--large-space);
-    
     font-size: 18px;
-
 }
 
-/* Hero Button */
+/* Menu button */
 #home button {
     padding: 14px 24px;
-
     border: none;
     border-radius: 5px;
-
     background-color: var(--accent);
     color: var(--neutral);
-
     font-size: 16px;
     font-weight: bold;
-
     cursor: pointer;
 }
 
 
-/* =================================
-   5. OTHER SECTIONS
-================================= */
+/* 5. Other Sections */
 
 main > section:not(#home) {
     padding: var(--section-padding) 40px;
 }
 
+/* Section headings */
 main > section h2 {
     font-size: var(--section-heading);
 }
 
 
-/* =================================
-   6. FOOTER
-================================= */
+/* 6. Footer */
 
 footer {
-
     padding: var(--large-space);
-
     background-color: var(--primary);
     color: var(--neutral);
-
     text-align: center;
-
 }
 
 
-/* =================================
-   7. MOBILE RESPONSIVENESS
-================================= */
+/* 7. Mobile Styling */
 
 @media (max-width: 700px) {
 
+    /* Stacks header items on smaller screens */
     header {
         flex-direction: column;
         align-items: flex-start;
@@ -207,25 +154,28 @@ footer {
         padding: var(--medium-space);
     }
 
+    /* Allows navigation links to wrap */
     nav ul {
         flex-wrap: wrap;
         justify-content: center;
         gap: var(--medium-space);
     }
 
+    /* Adjusts hero spacing */
     #home {
         padding: 70px var(--medium-space);
     }
 
+    /* Reduces heading size */
     #home h1 {
         font-size: 36px;
     }
 
+    /* Reduces section spacing */
     main > section:not(#home) {
         padding: 40px var(--medium-space);
     }
 
 }
 
-
-/* Task-02 Done!!! */
+/* End of Task 2 */
