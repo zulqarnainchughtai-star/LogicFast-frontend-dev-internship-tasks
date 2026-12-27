@@ -1,19 +1,60 @@
-﻿# LogicFast Frontend Internship Tasks
+# LogicFast Frontend Development Internship Tasks
 
-Daily frontend tasks built with HTML, CSS & JavaScript.
+This repository contains my completed tasks and projects from the **LogicFast Frontend Web Development Internship at LogicFast**.
 
-## Tasks
+Each task is organized in a separate folder to keep the work structured and easy to explore.
 
-**Task 01 – NAIN BITES:**
+## Repository Structure
 
-I used `<header>` to introduce NAIN BITES and `<nav>` to group its navigation links. `<main>` contains the primary homepage content, while `<section>` organizes it into meaningful areas such as the hero, about, menu, and opening hours. Finally, `<footer>` contains supporting restaurant information and copyright.
+```text
+LogicFast-frontend-dev-internship-tasks/
+│
+├── Task-01/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       └── images/
+│
+├── Task-02/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       ├── images/
+│       └── screenshots/
+│
+└── README.md
+```
+
+*More task folders will be added as the internship progresses.*
+
+## Completed Tasks
+
+### Task 1 – Project Setup & Semantic Page Structure
+- Created a basic restaurant website named **Nain Bites**.
+- Organized the project using HTML, CSS, and images folders.
+- Used semantic HTML elements such as `header`, `nav`, `main`, `section`, and `footer`.
+- Structured the page into different content sections.
+
+### Task 2 – Design System: Colours, Fonts & Spacing
+- Created a consistent colour palette.
+- Defined CSS variables for colours, typography, and spacing.
+- Applied a consistent font family and typography scale.
+- Styled the navigation and hero section.
+- Improved the overall visual consistency and readability.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- CSS Variables
+- Semantic HTML
+- Git and GitHub
+
+## Purpose
+
+The purpose of this repository is to maintain a collection of my internship tasks, track my progress, and demonstrate the practical frontend development skills I gain throughout the internship.
 
 ---
 
-**Task 02 – NAIN BITES Design System:**
-
-I created a consistent design system using CSS variables for colours, typography, and spacing. I selected a warm restaurant-inspired palette consisting of Deep Coffee, Terracotta, and Cream to give NAIN BITES a welcoming and elegant identity. I also styled the header, navigation, and hero section, established a clear typography hierarchy, and added mobile responsiveness using CSS media queries.
-
----
-
-**Zulqarnain Chughtai** | Frontend Intern @ LogicFast
+**Internship:** LogicFast – Frontend Web Development  
+**Status:** In Progress
