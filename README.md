@@ -31,6 +31,15 @@ LogicFast-frontend-dev-internship-tasks/
 │       ├── README.md
 │       └── SUBMISSION_NOTE.md
 │
+├── Task-04/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       ├── images/
+│       ├── screenshots/
+│       ├── README.md
+│       └── SUBMISSION_NOTE.md
+│
 └── README.md
 ```
 
@@ -57,6 +66,19 @@ LogicFast-frontend-dev-internship-tasks/
 - Used Flexbox to align card content and keep prices at the bottom.
 - Applied Flexbox to align the logo and navigation links.
 - Improved image optimization, spacing, and overall layout.
+
+### Task 4 – Responsive Design: Mobile First
+- Converted the existing website into a mobile-first responsive layout.
+- Added tablet and desktop breakpoints using CSS media queries.
+- Adjusted the menu grid to display one column on mobile, two columns on tablet, and three columns on desktop.
+- Made the navigation responsive across different screen sizes.
+- Scaled the hero heading and maintained a minimum 44px button height for comfortable tapping.
+- Adjusted typography, spacing, and image sizes for different screen widths.
+- Tested the website at 360px, 768px, and 1366px viewport widths.
+- Added mobile, tablet, and desktop screenshots.
+- Updated project documentation with responsive breakpoints and implementation details.
+- Published the responsive website using GitHub Pages.
+
 
 ## Technologies Used
 
