@@ -1,0 +1,330 @@
+/* 1. Design System */
+/*================================*/
+
+:root {
+
+    /* Website colours */
+    --primary: #6B3410;
+    --accent: #B94F0A;
+    --neutral: #FFF5EB;
+
+    /* Website font */
+    --font: Arial, Helvetica, sans-serif;
+
+    /* Mobile text sizes */
+    --heading-size: 36px;
+    --section-heading: 28px;
+    --body-size: 16px;
+    --nav-size: 15px;
+
+    /* Mobile spacing */
+    --small-space: 10px;
+    --medium-space: 16px;
+    --large-space: 24px;
+    --section-padding: 32px;
+    --page-padding: 25px;
+}
+
+
+/* 2. Basic Styling */
+/*================================*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--neutral);
+    color: var(--primary);
+
+    font-family: var(--font);
+    font-size: var(--body-size);
+
+    line-height: 1.6;
+}
+
+
+/* 3. Header and Navigation */
+/*================================*/
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--small-space);
+
+    padding: var(--small-space) var(--page-padding);
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    border-bottom: 1px solid var(--accent);
+}
+
+/* Restaurant name */
+header .branding {
+    display: flex;
+    align-items: center;
+    gap: var(--medium-space);
+}
+
+.logo img {
+    width: 65px;
+    object-fit: contain;
+}
+
+header .branding p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+nav {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--small-space);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+nav a {
+
+    color: var(--neutral);
+
+    font-size: var(--nav-size);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* 4. Hero Section */
+/*================================*/
+
+#home {
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    padding-bottom: 50px;
+}
+
+/* Main heading */
+#home h1 {
+    max-width: 750px;
+
+    margin-bottom: var(--large-space);
+
+    font-size: var(--heading-size);
+    line-height: 1.2;
+}
+
+/* Hero description */
+#home p {
+    max-width: 600px;
+    margin-bottom: var(--large-space);
+    font-size: 18px;
+}
+
+/*Menu button styling */
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 10px 24px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: var(--accent);
+    color: var(--neutral);
+
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    opacity: 0.9;
+}
+
+
+/* 5. Other Sections */
+/*================================*/
+
+main > section {
+    padding-top: var(--section-padding);
+    padding-left: var(--page-padding);
+    padding-right: var(--page-padding);
+}
+
+main > section h2 {
+    font-size: var(--section-heading);
+}
+
+
+
+/*6. Menu Section Styling*/
+/*================================*/
+
+.menu-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Grid layout for menu items */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium-space);
+}
+
+/* Menu card styling */
+.menu-card {
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    padding: var(--medium-space);
+}
+
+.card-bottom {
+    margin-top: auto;
+    padding-top: var(--medium-space);
+}
+
+
+/* 7. Opening Hours */
+/*================================*/
+
+#hours ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+}
+
+#hours li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--accent);
+}
+
+
+/* 8. Footer */
+/*================================*/
+
+footer {
+    margin-top: 50px;
+
+    padding: var(--large-space);
+
+    background-color: var(--primary);
+    color: var(--neutral);
+
+    text-align: center;
+}
+
+
+/* 9. Tablet Styling */
+/*================================*/
+
+@media (min-width: 481px) {
+
+    :root {
+        --heading-size: 42px;
+        --section-heading: 30px;
+
+        --medium-space: 18px;
+        --large-space: 32px;
+
+        --section-padding: 40px;
+        --page-padding: 30px;
+    }
+
+    header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav {
+        width: auto;  
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #home {
+        padding-bottom: 70px;
+    }
+
+    .menu-card img {
+        height: 300px;
+    }
+}
+
+
+/* 10. Desktop Styling */
+/*================================*/
+
+@media (min-width: 769px) {
+
+    :root {
+        --heading-size: 48px;
+        --section-heading: 32px;
+
+        --medium-space: 20px;
+        --large-space: 40px;
+
+        --section-padding: 50px;
+        --page-padding: 40px;
+    }
+
+    nav ul {
+        gap: var(--large-space);
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    #home {
+        padding-bottom: 100px;
+    }
+
+    .menu-card img {
+        height: 320px;
+    }
+
+    footer {
+        margin-top: 100px;
+    }
+}
+
+
