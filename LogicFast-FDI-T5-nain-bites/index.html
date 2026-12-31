@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nain Bites</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Website header and navigation -->
+    <header>
+
+        <!-- Restaurant logo -->
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="Nain Bites Logo">
+        </a>
+
+        <!-- Mobile navigation toggle -->
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- Main navigation links -->
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#hours">Hours</a>
+            <a class="order-button" href="#menu">Order Now</a>
+        </nav>
+
+    </header>
+
+    <!-- Main website content -->
+    <main>
+
+        <!-- Welcome section -->
+        <section id="home">
+
+            <div class="wc-text">
+
+                <p class="sec-name">— WELCOME TO NAIN BITES —</p>
+
+                <h1>
+                    Every Bite,
+                    <span>A Better Moment.</span>
+                </h1>
+
+                <p class="desc">
+                    Fresh ingredients, bold flavours, and the perfect place to eat, relax, and share.
+                </p>
+
+                <a href="#menu" class="hero-button">Explore Our Menu &rarr;</a>
+
+            </div>
+
+            <img src="images/menu/hero-img.png" alt="A delicious meal served at Nain Bites">
+
+        </section>
+
+        <!-- About the restaurant -->
+        <section id="about">
+
+            <img
+                src="images/about/about_img.jpeg"
+                alt="A welcoming restaurant dining area"
+                class="din-img">
+
+            <div class="about-data">
+
+                <p class="sec-name">— ABOUT US —</p>
+
+                <div class="sec-content">
+
+                    <h2>Good Food, Warm Memories</h2>
+
+                    <p>
+                        NAIN BITES is a fictional dining destination created
+                        around fresh ingredients, bold flavours, and a
+                        welcoming atmosphere.
+                    </p>
+
+                    <p>
+                        At NAIN BITES, we serve fresh, flavourful meals made with love.
+                        From crispy pizzas to rich pastas, every dish is crafted
+                        to make your day a little better.
+                    </p>
+
+                    <img
+                        src="images/about/about_icons.png"
+                        alt="Restaurant values and features"
+                        class="res-img">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured menu dishes -->
+        <section id="menu">
+
+            <p class="sec-name">— OUR MENU —</p>
+
+            <div class="sec-content">
+
+                <h2>Popular Dishes</h2>
+
+                <div class="menu-grid">
+
+                    <!-- Pizza card -->
+                    <article class="menu-card">
+                        <img src="images/menu/pizza.webp" alt="Nain Special Pizza">
+
+                        <div class="card-content">
+                            <h3>Nain Special Pizza</h3>
+                            <p>A delicious pizza topped with fresh ingredients and melted cheese.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 1,450</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Pasta card -->
+                    <article class="menu-card">
+                        <img src="images/menu/pasta.webp" alt="Creamy Alfredo Pasta">
+
+                        <div class="card-content">
+                            <h3>Creamy Alfredo Pasta</h3>
+                            <p>Rich and creamy pasta prepared with smooth Alfredo sauce and herbs.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 1,100</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Steak card -->
+                    <article class="menu-card">
+                        <img src="images/menu/steak.webp" alt="Smoky Grilled Steak">
+
+                        <div class="card-content">
+                            <h3>Smoky Grilled Steak</h3>
+                            <p>Tender grilled steak served with seasoned vegetables and special sauce.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 1,850</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Burger card -->
+                    <article class="menu-card">
+                        <img src="images/menu/burger.webp" alt="Classic Smash Burger">
+
+                        <div class="card-content">
+                            <h3>Classic Smash Burger</h3>
+                            <p>A juicy burger layered with fresh vegetables and melted cheese.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 950</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Fries card -->
+                    <article class="menu-card">
+                        <img src="images/menu/fries.webp" alt="Loaded Cheese Fries">
+
+                        <div class="card-content">
+                            <h3>Loaded Cheese Fries</h3>
+                            <p>Crispy golden fries topped with creamy melted cheese and seasoning.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 650</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dessert card -->
+                    <article class="menu-card">
+                        <img src="images/menu/dessert.webp" alt="Chocolate Lava Cake">
+
+                        <div class="card-content">
+                            <h3>Chocolate Lava Cake</h3>
+                            <p>A rich chocolate dessert with a warm and gooey centre.</p>
+
+                            <div class="card-bottom">
+                                <p class="price">Rs. 750</p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Restaurant opening hours -->
+        <section id="hours">
+
+            <p class="sec-name">— PLAN YOUR VISIT —</p>
+
+            <h2>Our Opening Hours</h2>
+
+            <p>
+                Walk-ins are always welcome, and table reservations are held
+                for 15 minutes past the booked time.
+            </p>
+
+            <ul class="open-hours">
+                <li>Monday - Friday: 12:00 PM - 10:00 PM</li>
+                <li>Saturday: 01:00 PM - 11:00 PM</li>
+                <li>Sunday: 02:00 PM - 09:00 PM</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Contact details and copyright -->
+    <footer>
+
+        <div class="details">
+
+            <!-- Restaurant introduction -->
+            <div class="f_desc">
+
+                <div class="f_logo">
+                    <a href="#home" class="logo">
+                        <img src="images/logo.png" alt="Nain Bites Logo">
+                    </a>
+                </div>
+
+                <p class="f_heading">Food. Flavour. Happiness.</p>
+
+                <p>
+                    Fresh ingredients, warm hospitality, and memorable
+                    dining experiences crafted for every table.
+                </p>
+
+            </div>
+
+            <!-- Footer navigation -->
+            <div class="f_explore-nav">
+
+                <p class="f_heading">Explore</p>
+
+                <nav class="f_nav-menu">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#hours">Hours</a>
+                    <a href="#menu">Order Now</a>
+                </nav>
+
+            </div>
+
+            <!-- Contact information -->
+            <div class="f-contact">
+
+                <p class="f_heading">Contact Details</p>
+
+                <div class="f-contact-info">
+                    <p>Email: hello@nainbites.xyz</p>
+                    <p>Phone: +923XXXXXXXXX</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright information -->
+        <div class="copyright">
+
+            <p>&copy; 2026 NAIN BITES. All rights reserved.</p>
+
+            <p>Freshly crafted daily. Dine-in & Takeaway</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+
+
+<!-- Task 5 Done! -->
