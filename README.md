@@ -40,6 +40,16 @@ LogicFast-frontend-dev-internship-tasks/
 │       ├── README.md
 │       └── SUBMISSION_NOTE.md
 │
+├── Task-05/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       ├── images/
+│       ├── recording/
+│       ├── screenshots/
+│       ├── README.md
+│       └── SUBMISSION-NOTE.md
+│
 └── README.md
 ```
 
@@ -79,6 +89,20 @@ LogicFast-frontend-dev-internship-tasks/
 - Updated project documentation with responsive breakpoints and implementation details.
 - Published the responsive website using GitHub Pages.
 
+### Task 5 – Week 1 Demo: Present Your Work Like a Professional
+- Refined the existing Nain Bites UI design to make it more attractive, consistent, and user-friendly.
+- Improved the overall appearance, colours, spacing, alignment, and layout.
+- Reviewed and polished the hero, About, menu, opening hours, and footer sections.
+- Presented six fictional menu dishes with images, descriptions, and PKR prices.
+- Maintained responsive layouts for mobile, tablet, and desktop screens.
+- Added screenshots demonstrating the website on three different device sizes.
+- Recorded a short website walkthrough covering the hero section, menu, and responsive mobile layout.
+- Prepared professional project documentation, including a README and submission note.
+- Published the final project using GitHub Pages.
+
+**Task 5 Links:**
+- [Live Website](https://zulqarnainchughtai-star.github.io/LogicFast-FDI-T5-nain-bites/)
+- [GitHub Repository](https://github.com/zulqarnainchughtai-star/LogicFast-FDI-T5-nain-bites)
 
 ## Technologies Used
 
