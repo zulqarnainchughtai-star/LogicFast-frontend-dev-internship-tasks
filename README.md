@@ -49,8 +49,19 @@ LogicFast-frontend-dev-internship-tasks/
 │       ├── screenshots/
 │       ├── README.md
 │       └── SUBMISSION-NOTE.md
+│ 
+├── Task-06/
+│   └── Nain-Bites/
+│       ├── index.html
+│       ├── css/
+│       ├── images/
+│       ├── js/
+│       ├── screenshots/
+│       ├── README.md
+│       └── SUBMISSION-NOTE.md
 │
 └── README.md
+
 ```
 
 *More task folders will be added as the internship progresses.*
@@ -99,6 +110,18 @@ LogicFast-frontend-dev-internship-tasks/
 - Recorded a short website walkthrough covering the hero section, menu, and responsive mobile layout.
 - Prepared professional project documentation, including a README and submission note.
 - Published the final project using GitHub Pages.
+
+### Task 6 – JavaScript Basics: Interactive Menu Filter
+- Used the optimized Task 5 Nain Bites project as the starting point.
+- Added four interactive menu category filters: All, Starters, Mains, and Desserts.
+- Assigned `data-category` attributes to menu cards to identify their categories.
+- Implemented JavaScript event listeners to filter dishes instantly without reloading the page.
+- Added active button highlighting to indicate the currently selected category.
+- Organized JavaScript code in a separate `js/main.js` file.
+- Tested every filter twice to ensure consistent functionality.
+- Captured desktop screenshots of all four filter states and an additional mobile screenshot.
+- Updated project documentation with implementation details and testing results.
+- Published the interactive website using GitHub Pages.
 
 ## Technologies Used
 
