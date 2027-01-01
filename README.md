@@ -100,10 +100,6 @@ LogicFast-frontend-dev-internship-tasks/
 - Prepared professional project documentation, including a README and submission note.
 - Published the final project using GitHub Pages.
 
-**Task 5 Links:**
-- [Live Website](https://zulqarnainchughtai-star.github.io/LogicFast-FDI-T5-nain-bites/)
-- [GitHub Repository](https://github.com/zulqarnainchughtai-star/LogicFast-FDI-T5-nain-bites)
-
 ## Technologies Used
 
 - HTML5
