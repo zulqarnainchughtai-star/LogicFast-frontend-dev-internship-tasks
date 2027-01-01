@@ -358,8 +358,7 @@ main > section .sec-content {
 footer {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    align-items: start;
     gap: 50px;
 
     margin-top: var(--page-padding);
@@ -383,11 +382,10 @@ footer .f-contact,
 footer .copyright {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    align-items: start;
+    
     gap: 10px;
 
-    text-align: center;
 }
 
 footer .f_heading {
@@ -415,12 +413,37 @@ footer .f_nav-menu a {
     text-decoration: none;
 }
 
+
+.f-contact-info a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.f-contact-info a:hover {
+    color: var(--accent);
+}
+
+
 footer .copyright p {
     font-size: 10px;
 }
 
 
-/* 10. Tablet Styling */
+/* 10. Keyboard Accessibility */
+/*================================*/
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+
+
+/* 11. Tablet Styling */
 /*================================*/
 
 @media (min-width: 481px) {
@@ -490,7 +513,7 @@ footer .copyright p {
 }
 
 
-/* 11. Desktop Styling */
+/* 12. Desktop Styling */
 /*================================*/
 
 @media (min-width: 769px) {

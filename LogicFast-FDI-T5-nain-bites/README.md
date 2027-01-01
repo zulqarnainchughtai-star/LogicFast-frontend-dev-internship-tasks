@@ -107,14 +107,32 @@ LogicFast-FDI-T5-nain-bites/
 │   └── recording.mp4
 │
 ├── screenshots/
-│   ├── iPad Mini.png
-│   ├── iPhone 16 Pro Max.png
-│   └── Nest Hub Max.png
-│
+│   ├── table.png
+│   ├── mobile.png
+│   ├── desktop.png
+│   ├── before-task-5.png
+│   └── after-task-5.png
 ├── index.html
 ├── README.md
 └── SUBMISSION-NOTE.md
 ```
+
+## Improvements & Optimization
+
+- Improved menu descriptions to make the dishes more appealing and informative.
+- Made email and phone contact details clickable.
+- Added visible keyboard focus styles to improve accessibility.
+- Reviewed keyboard navigation and colour contrast.
+- Converted selected PNG and JPEG images to WebP.
+- Reduced the four converted images from approximately 1.02 MB to 344 KB, saving around 66% of their combined size.
+- Organized screenshots using clear, hyphenated filenames.
+- Added before-and-after screenshots to demonstrate UI improvements.
+
+## Performance Evidence
+
+The project originally contained 10 images with a combined size of approximately 1.86 MB. Selected images were converted to WebP to reduce file sizes while maintaining visual quality.
+
+The updated image collection is approximately 1.17 MB after replacing the original files.
 
 ## Future Improvements
 
